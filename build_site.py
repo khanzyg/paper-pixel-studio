@@ -112,7 +112,7 @@ FAQ = [
     ("Which paper sizes are included?",
      "The Cozy Coloring Book and the mini coloring packs include US Letter and A4 PDFs (English). The 2027 Coloring Calendar &amp; Weekly Planner includes three editions: A4 (Korean), US Letter (English) and GoodNotes (iPad). Each Gumroad listing shows exactly which files are included."),
     ("Do the mini coloring packs overlap with the full coloring book?",
-     "Yes — each mini pack is a themed selection of 10 designs from the 30 coloring designs in the full 40-page 2027 Cozy Coloring Book. If you own the full book, you already have those 10 designs. Mini Pack 01 (Cozy Interiors) and Mini Pack 02 (Cozy Seasons) do not overlap each other."),
+     "Yes — Mini Pack 01 (Cozy Interiors) is a themed selection of 10 designs from the 30 coloring designs in the full 40-page 2027 Cozy Coloring Book. If you own the full book, you already have those 10 designs."),
     ("Can I color these on an iPad?",
      "Yes. The PDFs open in GoodNotes and similar apps, and the coloring calendar includes a dedicated GoodNotes file with clickable month tabs. The coloring book and mini packs are print-ready PDFs that also work on a tablet."),
     ("What license do I get?",
