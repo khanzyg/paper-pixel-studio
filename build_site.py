@@ -3,7 +3,7 @@
 
 Output: index.html, 404.html, sitemap.xml, robots.txt, .nojekyll in this folder.
 All product facts, prices and URLs reflect the live Gumroad listings as of
-2026-12-21 (launch prices through 2027-01-10; regular prices from 2027-01-11).
+2026-12-22 (launch prices through 2027-01-10; regular prices from 2027-01-11).
 No reviews, ratings or testimonials are published — only verified facts.
 """
 import json
@@ -12,7 +12,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 SITE = "https://khanzyg.github.io/paper-pixel-studio/"
-UPDATED = "2026-12-21"
+UPDATED = "2026-12-22"
 PROFILE = "https://paperpixeldesk.gumroad.com"
 
 # ---------------------------------------------------------------- products
@@ -66,6 +66,19 @@ PRODUCTS = [
         "category": "Mini Coloring Pack",
     },
     {
+        "id": "mini-pack-02",
+        "badge": "Mini pack 02",
+        "name": "Cozy Seasons — Mini Coloring Pack (Mini Pack 02)",
+        "desc": "10 single-sided coloring pages selected from the 30 coloring designs in the full 40-page "
+                "2027 Cozy Coloring Book — a year of cozy seasons, from spring gardens to a winter knitting basket. "
+                "If you own the full book, you already have all 10.",
+        "facts": ["10 pages · 2 PDFs: US Letter + A4 (English)", "PDF pp. 11–35 of the 40-page book", "300+ DPI line art"],
+        "price": "2.99", "regular": None, "price_note": "$2.99 · instant download",
+        "url": "https://paperpixeldesk.gumroad.com/l/2027-cozy-mini-coloring-pack-cozy-seasons",
+        "img": "assets/img/mini-pack-02.jpg", "img_alt": "Cozy Seasons — Mini Coloring Pack 02 cover with three seasonal sample pages",
+        "category": "Mini Coloring Pack",
+    },
+    {
         "id": "money-os",
         "badge": "Workbook",
         "name": "2027 Freelancer &amp; Small Business Money OS",
@@ -112,7 +125,7 @@ FAQ = [
     ("Which paper sizes are included?",
      "The Cozy Coloring Book and the mini coloring packs include US Letter and A4 PDFs (English). The 2027 Coloring Calendar &amp; Weekly Planner includes three editions: A4 (Korean), US Letter (English) and GoodNotes (iPad). Each Gumroad listing shows exactly which files are included."),
     ("Do the mini coloring packs overlap with the full coloring book?",
-     "Yes — Mini Pack 01 (Cozy Interiors) is a themed selection of 10 designs from the 30 coloring designs in the full 40-page 2027 Cozy Coloring Book. If you own the full book, you already have those 10 designs."),
+     "Yes — Mini Pack 01 (Cozy Interiors) and Mini Pack 02 (Cozy Seasons) are each a themed selection of 10 designs from the 30 coloring designs in the full 40-page 2027 Cozy Coloring Book. If you own the full book, you already have those designs."),
     ("Can I color these on an iPad?",
      "Yes. The PDFs open in GoodNotes and similar apps, and the coloring calendar includes a dedicated GoodNotes file with clickable month tabs. The coloring book and mini packs are print-ready PDFs that also work on a tablet."),
     ("What license do I get?",
